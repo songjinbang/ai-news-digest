@@ -32,7 +32,7 @@
 > 📋 查看完整报告 → AI日报/2026-05-16-完整.md
 ```
 
-完整版示例见：[Desktop/AI日报/2026-05-16-完整.md](https://github.com/jinbang-song/ai-news-digest)
+完整版示例见：[Desktop/AI日报/2026-05-16-完整.md](https://github.com/songjinbang/ai-news-digest)
 
 ---
 
@@ -41,7 +41,7 @@
 ### 1. 安装依赖
 
 ```bash
-git clone https://github.com/jinbang-song/ai-news-digest.git
+git clone https://github.com/songjinbang/ai-news-digest.git
 cd ai-news-digest
 npm install
 ```
